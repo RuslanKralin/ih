@@ -1,0 +1,7 @@
+export { default as Contacts } from './Contacts'
+export { default as Questionary } from './Questionary'
+export { default as Schedule } from './Schedule'
+export { default as StudentInfo } from './StudentInfo'
+export { default as CurrentCourse } from './CurrentCourse'
+export { default as History } from './History'
+export { default as Payment } from './Payment'

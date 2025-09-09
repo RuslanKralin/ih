@@ -1,0 +1,8 @@
+export { default as OfficeModel } from './Office.model'
+export { default as CitiesModel } from './Cities.model'
+export { default as GovermentAgencyModel } from './GovermentAgency.model'
+export { default as KnowledgeLevelModel } from './KnowledgeLevel.model'
+export { default as PatternScheduleModel } from './PatternSchedule.model'
+export { default as PatternSemesterModel } from './PatternSemester.model'
+export { default as GroupsModel } from './Groups.model'
+export { default as DocumentsModel } from './Documents.model'
